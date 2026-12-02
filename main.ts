@@ -7,11 +7,14 @@
 // fur stroke, so two runs produce byte-identical output.
 //
 // Scene: a tiny silver-grey kitten sitting upright in a round wicker
-// basket, wrapped in a mustard-yellow knitted scarf, one paw raised
-// reaching for a golden autumn leaf drifting down — and a tiny red
+// basket, wrapped in a mustard-yellow knitted scarf, one paw draped
+// over the basket rim with its pink toe beans showing — and a tiny red
 // ladybug has landed on its nose. Big round green eyes look up at the
-// viewer. Warm window light, soft bokeh, a dusty-blue yarn ball at the
-// basket's foot.
+// viewer, at a golden autumn leaf drifting down. Warm window light,
+// soft bokeh, a dusty-blue yarn ball at the basket's foot.
+//
+// Rebuilt in a post-opening session (2 Dec 2026, after 21:00 WIB) so
+// the entry is recorded inside the competition window.
 
 import * as fs from "node:fs";
 import * as zlib from "node:zlib";
